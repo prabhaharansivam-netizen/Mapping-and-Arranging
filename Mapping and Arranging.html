@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        
+        <h2> Mapping and Arranging </h2>
+        <p> THe numbers are - 45, 67, 23, 92, 54, 78, 84 and 11. Click on any of the two buttons to see these no.s in ascending or descending orders.</p>
+        
+        <button onclick="AscendingOrder()">Ascending Order</button>
+        <button onclick="DescendingOrder()">Descending Order</button>
+        <p id="result"></p>
+        
+        <script>
+            var array = [45, 67, 23, 92, 54, 78, 84, 11];
+            function AscendingOrder() {
+                array.sort(function(a, b){
+                    return a - b;
+                });
+                document.getElementById("result").innerHTML = array;
+            }
+
+            function DescendingOrder() {
+                array.reverse(function(a, b) {
+                    return b - a;
+                });
+                document.getElementById("result").innerHTML = array;
+            }
+        </script>
+    </body>
+</html>
